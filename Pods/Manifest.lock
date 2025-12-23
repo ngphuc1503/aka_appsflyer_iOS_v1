@@ -1,0 +1,18 @@
+PODS:
+  - AppsFlyerFramework (6.17.7):
+    - AppsFlyerFramework/Main (= 6.17.7)
+  - AppsFlyerFramework/Main (6.17.7)
+
+DEPENDENCIES:
+  - AppsFlyerFramework
+
+SPEC REPOS:
+  trunk:
+    - AppsFlyerFramework
+
+SPEC CHECKSUMS:
+  AppsFlyerFramework: ae7caf1688348f2d7a742037bd4fc6966d39d362
+
+PODFILE CHECKSUM: 9db3774717230ba69f5a843f7ae1bf9cd528a071
+
+COCOAPODS: 1.16.2

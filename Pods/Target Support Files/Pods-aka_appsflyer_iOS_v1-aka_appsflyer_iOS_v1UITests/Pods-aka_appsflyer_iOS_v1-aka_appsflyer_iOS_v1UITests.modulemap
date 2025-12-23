@@ -1,0 +1,6 @@
+framework module Pods_aka_appsflyer_iOS_v1_aka_appsflyer_iOS_v1UITests {
+  umbrella header "Pods-aka_appsflyer_iOS_v1-aka_appsflyer_iOS_v1UITests-umbrella.h"
+
+  export *
+  module * { export * }
+}
